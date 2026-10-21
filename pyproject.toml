@@ -1,0 +1,6 @@
+[project]
+name = "GISParser"
+version = "0.1.0"
+description = "GIS parser for tourism territory data"
+requires-python = ">=3.11"
+dependencies = []
