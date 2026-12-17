@@ -1,0 +1,188 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.362101,
+          53.2440471
+        ]
+      },
+      "properties": {
+        "external_id": "node/1306418718",
+        "name": "Выставочная галерея",
+        "category": "artwork",
+        "attributes": "{\"name\": \"Выставочная галерея\", \"tourism\": \"artwork\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.364258,
+          53.2441305
+        ]
+      },
+      "properties": {
+        "external_id": "node/1306418726",
+        "name": "Десна",
+        "category": "hotel",
+        "attributes": "{\"name\": \"Десна\", \"tourism\": \"hotel\", \"website\": \"https://desna32.ru/\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3592909,
+          53.2471901
+        ]
+      },
+      "properties": {
+        "external_id": "node/1327986897",
+        "name": null,
+        "category": "theme_park",
+        "attributes": "{\"tourism\": \"theme_park\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3659117,
+          53.2415953
+        ]
+      },
+      "properties": {
+        "external_id": "node/13897206757",
+        "name": "Женская гимназия Николая Лебедева",
+        "category": "attraction",
+        "attributes": "{\"addr:city\": \"Брянск\", \"addr:housenumber\": \"2\", \"addr:street\": \"улица Карла Маркса\", \"name\": \"Женская гимназия Николая Лебедева\", \"operator\": \"УФНС России по Брянской области\", \"tourism\": \"attraction\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3626793,
+          53.2416956
+        ]
+      },
+      "properties": {
+        "external_id": "node/13897206758",
+        "name": "Полицейский дворец",
+        "category": "attraction",
+        "attributes": "{\"addr:city\": \"Брянск\", \"addr:housenumber\": \"39\", \"addr:postcode\": \"241050\", \"addr:street\": \"улица Фокина\", \"name\": \"Полицейский дворец\", \"operator\": \"Сеченовский университет\", \"tourism\": \"attraction\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3599149,
+          53.2459914
+        ]
+      },
+      "properties": {
+        "external_id": "node/5116139464",
+        "name": "Емеля",
+        "category": "artwork",
+        "attributes": "{\"artwork_type\": \"sculpture\", \"name\": \"Емеля\", \"tourism\": \"artwork\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3594765,
+          53.2459362
+        ]
+      },
+      "properties": {
+        "external_id": "node/9936811258",
+        "name": "Сошлись семь мужиков",
+        "category": "artwork",
+        "attributes": "{\"name\": \"Сошлись семь мужиков\", \"tourism\": \"artwork\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3646705,
+          53.24249325
+        ]
+      },
+      "properties": {
+        "external_id": "way/105694587",
+        "name": "Центральная",
+        "category": "hotel",
+        "attributes": "{\"addr:city\": \"Брянск\", \"addr:housenumber\": \"7\", \"addr:place\": \"площадь Карла Маркса\", \"addr:postcode\": \"241050\", \"addr:street\": \"площадь Карла Маркса\", \"building\": \"yes\", \"internet_access\": \"wlan\", \"name\": \"Центральная\", \"opening_hours\": \"24/7\", \"tourism\": \"hotel\", \"website\": \"https://www.centralhotel32.ru/\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3643149,
+          53.24415355
+        ]
+      },
+      "properties": {
+        "external_id": "way/196492386",
+        "name": null,
+        "category": "hotel",
+        "attributes": "{\"addr:housenumber\": \"39\", \"addr:street\": \"проспект Ленина\", \"building\": \"apartments\", \"building:levels\": \"5\", \"tourism\": \"hotel\"}",
+        "territory_code": "bryansk",
+        "source_id": "osm_map",
+        "job": "014270c0-a4e3-408a-b387-082b6b922dbf",
+        "payload_id": "d110d1ff-0282-41ef-a0b3-5806dfb0a879"
+      }
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "description": "Центр Брянска, 17.12.2026. Объекты с тегом tourism. Для way показан центр ограничивающего прямоугольника. Телефоны исключены.",
+  "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=34.354,53.24,34.366,53.25"
+}
