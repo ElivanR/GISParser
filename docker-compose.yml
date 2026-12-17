@@ -1,0 +1,78 @@
+x-env: &env
+  DATABASE_URL: postgresql+psycopg://${DB_USER}:${DB_PASSWORD}@db:5432/${DB_NAME}
+  BROKER_URL: amqp://gis:${BROKER_PASSWORD}@rabbit:5672//
+  THREADS_PER_AGENT: ${THREADS_PER_AGENT:-4}
+
+x-app: &app
+  image: gisparser:mvp
+  pull_policy: never
+  environment: *env
+  restart: unless-stopped
+  depends_on:
+    init:
+      condition: service_completed_successfully
+    rabbit:
+      condition: service_healthy
+
+x-worker: &worker
+  <<: *app
+  command: ["sh", "-c", "exec celery -A tourism_pipeline.broker:app worker -Q $$QUEUES --pool=solo --concurrency=1 -l INFO"]
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  rabbit:
+    image: rabbitmq:4-alpine
+    hostname: rabbit
+    environment:
+      RABBITMQ_DEFAULT_USER: gis
+      RABBITMQ_DEFAULT_PASS: ${BROKER_PASSWORD:?Set BROKER_PASSWORD}
+    volumes: [messages:/var/lib/rabbitmq]
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  init:
+    <<: *app
+    build: .
+    command: ["gisparser","init"]
+    restart: "no"
+    depends_on:
+      db:
+        condition: service_healthy
+  dispatcher:
+    <<: *app
+  geo:
+    <<: *worker
+    environment:
+      <<: *env
+      QUEUES: geo,file
+  geo-backup:
+    <<: *worker
+    environment:
+      <<: *env
+      QUEUES: geo
+  file:
+    <<: *worker
+    environment:
+      <<: *env
+      QUEUES: file
+  html:
+    <<: *worker
+    environment:
+      <<: *env
+      QUEUES: html
+volumes:
+  database:
+  messages:

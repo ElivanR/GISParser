@@ -1,27 +1,62 @@
-# Python
+# Python environments and build artifacts
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+*.egg-info/
+build/
+dist/
 
-# Environment variables
+# Local configuration and secrets
 .env
 .env.*
 !.env.example
+*.env
+/secrets/
+*.key
+*.p12
+*.pfx
 
-# IDE
+# Editor and OS files
 .vscode/
 .idea/
+.vs/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+/.github/modernize/.runtime/
 
-# Temporary files
+# Runtime files
 *.log
 *.tmp
+*.pid
+celerybeat-schedule*
 
-# Local datasets
+# Local datasets and exports (publish selected samples under examples/output/)
 data/raw/
 data/processed/
+/results/
 
-# Testing
+# SQLite databases, transaction journals and shared memory
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Testing and static analysis
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
 .coverage
+.coverage.*
+coverage.xml
 htmlcov/
