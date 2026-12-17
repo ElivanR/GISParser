@@ -1,0 +1,4 @@
+territory_code;indicator_code;period;value;unit
+demo;capacity;2025;1 250;мест
+demo;occupancy;2025-01;45,5;%
+other;capacity;2025;999;мест

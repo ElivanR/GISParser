@@ -1,0 +1,7 @@
+{"elements":[
+  {"type":"node","id":1,"lat":53.25,"lon":34.35,"tags":{"tourism":"museum","name":"Учебный музей"}},
+  {"type":"way","id":1,"center":{"lat":53.26,"lon":34.36},"tags":{"tourism":"hotel"}},
+  {"type":"node","id":1,"lat":53.25,"lon":34.35,"tags":{"tourism":"museum","name":"Учебный музей"}},
+  {"type":"node","id":2,"lat":95,"lon":34.35,"tags":{"tourism":"hotel"}}
+]
+}
